@@ -15,7 +15,7 @@ from typing import List, Tuple, Any
 # ---------- Path Configuration (User must verify) ----------
 # Please verify these paths on your system before running.
 input_dir = r""
-output_dir = r""
+output_dir = os.path.join(input_dir, "output")
 poppler_path = r"C:\poppler-25.12.0\Library\bin"  
 tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 
